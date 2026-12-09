@@ -14,7 +14,7 @@
 |---|---|---|
 | [**Lupe**](https://github.com/SeHeOr2005/Lupe) | Telegram bot that finds public funding calls and contracts (SECOP II), summarizes them with Gemini, drafts proposals and tracks each application. REST API documented with Swagger, in production. *Team project.* | TypeScript, Node.js, Prisma, PostgreSQL, Docker, Gemini |
 | [**Algorithm analysis project**](https://github.com/Redo08/Proyecto-Analisis-2026-2) | Greedy algorithms for budget allocation and participant selection, compared against the optimum on reproducible test cases. *Team project.* | Python |
-| [**Fashion-MNIST multimodal CNN**](https://github.com/JuanManuelMartinezS/fashion-mnist-multimodal-cnn) | Three-branch network (2D CNN, MobileNetV2 transfer learning, 1D CNN) plus a voting ensemble, with honest ablation notes. | Python, TensorFlow, PyTorch, scikit-learn |
+| [**Fashion-MNIST multimodal CNN**](https://github.com/JuanManuelMartinezS/fashion-mnist-multimodal-cnn) | Three-branch network (2D CNN, MobileNetV2 transfer learning, 1D CNN) plus a voting ensemble, with documented limitations. | Python, TensorFlow, PyTorch, scikit-learn |
 | [**MS-Security**](https://github.com/Redo08/ms-security) | Authentication and authorization microservice: JWT, 2FA by email, role-based permissions, Firebase integration. | Java 17, Spring Boot, MongoDB, Docker |
 | [**Quail egg incubator**](https://github.com/JuanManuelMartinezS/egg-incubator) | Full control loop from sensor to web interface, comparing manual, hysteresis and PWM control. | Arduino, JavaScript |
 | [**Delivery Motorcycle**](https://github.com/JuanManuelMartinezS/deliveryMotorcycle) | Delivery management platform with role-based views and a Flask backend. | React, TypeScript, Python, Flask |
